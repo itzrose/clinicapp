@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Prescription</h2>
+<p>Patient: {{ patient.name }}</p>
+<p>Age: {{ patient.age }} | Gender: {{ patient.gender }}</p>
+<p>Symptoms: {{ visit.symptoms }}</p>
+<p>Diagnosis: {{ visit.diagnosis }}</p>
+<p>Prescription: {{ visit.prescription }}</p>
+<a href="{{ url_for('prescription_pdf', visit_id=visit._id) }}">Download PDF</a>
+{% endblock %}
